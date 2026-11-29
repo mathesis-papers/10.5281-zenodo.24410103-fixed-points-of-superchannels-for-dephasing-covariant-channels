@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "yoeli-gour-destruction-superchannel",
-  "version": 4,
-  "repository_url": "https://github.com/mathesis-papers/yoeli-gour-destruction-superchannel",
-  "site_url": "https://papers.trureturing.org/yoeli-gour-destruction-superchannel/",
   "doi": "10.5281/zenodo.24410104",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/yoeli-gour-destruction-superchannel",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/yoeli-gour-destruction-superchannel/",
   "slides": [],
-  "visualizations": []
+  "version": 4,
+  "visualizations": [],
+  "work": "yoeli-gour-destruction-superchannel"
 }
