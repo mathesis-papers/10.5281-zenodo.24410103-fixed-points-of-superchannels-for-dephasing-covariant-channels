@@ -22,9 +22,9 @@
   "sha256": {
     "CHANGELOG.md": "7167eb14061c48e1d95e89ddffd084fc549a026091808df4964d25e415b41da7",
     "CITATION.cff": "d97608885bcba5f0a6efb1e892c6957e30859941b120d2a8d6348f0bb439eb59",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "8017a8d3c351f8768c0f30076c64556f9041225de5efa0f9ca3d3151ed77018a",
+    "README.md": "e41eedf82758defef6af1b55a3b3303c817fb35b193e180076568d059291cba2",
     "formalization/nodes.json": "abfb8c22c38ddd20c3e53b4784de6e1e9858da3ddbe99636d8dd6f467331c41a",
     "manuscript/yoeli-gour-destruction-superchannel-r4/README.md": "cbdda4586c7ea4718e3aef6db632fb7f63b8e732519120d4efe031daa7d5d013",
     "manuscript/yoeli-gour-destruction-superchannel-r4/metadata.json": "3b8972a18ffed5c9785034f918aaaea220ccc0d5c153786a702a2c035e897758",
@@ -38,5 +38,5 @@
     "paper.pdf": "889ca4368f188227fc39c1c5fa4b843bcbfac0201db55bf54c4fc33e131eaa51",
     "source.archive": "b021b870e21b5220689f1c10954390036787ec00d8e01adfa8d6cd75f85ef9b4"
   },
-  "snapshot_identity": "d528819e255a57937541a22e317b513f324ab138deb90afc3c9d5689bc4223dd"
+  "snapshot_identity": "4fdf4295023f9c49546ef8aa40841c84e5c4ab4b5a41c42907fb12f1c355d112"
 }
