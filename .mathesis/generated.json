@@ -34,9 +34,9 @@
     "manuscript/yoeli-gour-destruction-superchannel-r4/source-manifest.json": "66af702c945a1048226ba342f6a71342a70b36d8d23ac0b3571f53e8ccbae090",
     "manuscript/yoeli-gour-destruction-superchannel-r4/verification.json": "f2872a9bcedf8b0014820c428ea0697cecc0d7c6ae3768df388ca530e9d68920",
     "manuscript/yoeli-gour-destruction-superchannel-r4/verify.py": "9cd5d7b47fb69bf9ae46e00a355e474ff057267d0f8224ae9c092c30031741d5",
-    "paper.json": "ab4a8ea153527ad9fbe1f607f3e6eae15fa1e8515b484f4adf72edfb8aff0934",
+    "paper.json": "2797bda8eb6f77da764a0debd44a774ef8e1db5f98d373eadd89ef1ded20cafe",
     "paper.pdf": "889ca4368f188227fc39c1c5fa4b843bcbfac0201db55bf54c4fc33e131eaa51",
     "source.archive": "b021b870e21b5220689f1c10954390036787ec00d8e01adfa8d6cd75f85ef9b4"
   },
-  "snapshot_identity": "4fdf4295023f9c49546ef8aa40841c84e5c4ab4b5a41c42907fb12f1c355d112"
+  "snapshot_identity": "035621b787d8749c3a6e308cb90285ca69b9f6aa0001c99496eac5100dc8477e"
 }
