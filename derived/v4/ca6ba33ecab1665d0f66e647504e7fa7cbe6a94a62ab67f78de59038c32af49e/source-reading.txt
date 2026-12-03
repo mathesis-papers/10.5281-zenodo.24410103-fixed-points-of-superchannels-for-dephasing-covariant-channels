@@ -1,0 +1,335 @@
+    Fixed points of superchannels for dephasing-covariant channels
+                         Haobo Ma                             Wenlin Zhang
+                ChronoAI Pte Ltd, Singapore            National University of Singapore
+                                                        ChronoAI Pte Ltd, Singapore
+
+                                          12 November 2026
+
+
+                                              Abstract
+         Extending the two-sided destruction construction of Saxena, Chitambar and Gour (2019),
+      we answer Yoeli and Gour’s ﬁxed-superchannel question in Instability as a Quantum Re-
+      source, arXiv:2602.18323v1, p. 5, Open directions, negatively: in every dimension d ≥ 3, the
+      dephasing-covariant channels are not exactly the ﬁxed channels of any deterministic super-
+      channel. Indeed, any superchannel ﬁxing all such channels must be the identity on the full
+      space of linear maps. The proof uses the completely depolarizing channel and a connected
+      spanning family of monomial-unitary Choi vectors. For qubits an explicit idempotent super-
+      channel has the requested ﬁxed set, and the same construction works for pinching into two
+      orthogonal sectors. The obstruction also holds for uniformity-preserving channels in every
+      dimension at least two, and both obstructions persist with an unrestricted quantum side
+      system. We separate these results from the known two-sided destruction construction, and
+      exhibit the positivity obstruction to a natural linear projection onto the covariant maps.
+
+
+1     The question and the setting
+Yoeli and Gour, in Instability as a Quantum Resource, arXiv:2602.18323v1, p. 5, Open directions,
+identify as a “key open question” whether “destruction-covariant channels themselves arise as
+ﬁxed points of an idempotent superchannel” [1]. We answer this question negatively for complete
+dephasing in dimension three and above. Complete dephasing is an admissible destruction
+channel: it is idempotent, completely positive and trace preserving (CPTP), and ﬁxes the full-
+rank state I/d. The quoted question is absent from the revised Open directions paragraph [2,
+v2, p. 5]; our posing locator is v1.
+    Let Md denote the complex d × d matrices, with standard basis |0i, . . . , |d − 1i and matrix
+units Ejk = |jihk|. Write
+
+                       ∑
+                       d−1
+            ∆d (X) =         Ejj XEjj ,    Dd (X) = Tr(X)I/d,         AdU (X) = U XU ∗ .
+                       j=0
+
+A channel N : Md → Md is dephasing covariant if N ∆d = ∆d N ; denote this class by DIOd . This
+is the commuting condition for the dephasing resource-destroying map [3]. It is distinct from
+covariance of a superchannel under the two-sided channel dephasing construction of Saxena,
+Chitambar and Gour (2019 preprint; 2020 publication) [5]. The latter framework takes classical
+channels as its ﬁxed objects; it does not identify all dephasing-covariant channels with ﬁxed
+objects. Ahnefeld, Theurer and Plenio [6, Deﬁnition 9, Theorem 10] characterize compatible
+higher-order operations for DIO. Compatibility under composition is diﬀerent from the existence
+of a retraction ﬁxing every DIO channel, which is the question considered here.
+    Let Ld be the complex vector space of all complex-linear maps Md → Md . Use the input-ﬁrst
+Choi convention              ∑                              ∑
+                       JN =     Ejk ⊗ N (Ejk ),     |U ii =    |ji ⊗ U |ji.
+                                 j,k                             j
+
+
+                                                   1
+Then JAdU = |U iihhU | and JDd = Id2 /d. A deterministic superchannel is a physical pre- and post-
+processing transformation of channels, allowing a memory system. Its complex-linear extension
+Θ : Ld → Ld induces a completely positive map T : Md2 → Md2 through T (JN ) = JΘ(N ) [4,
+pp. 2–3, Eqs. (6)–(7) and Theorem 1].
+
+Theorem 1. Let d ≥ 3. If a complex-linear transformation Θ : Ld → Ld has completely positive
+Choi action and ﬁxes every channel in DIOd , then Θ = id on Ld . Consequently, no deterministic
+superchannel has ﬁxed CPTP set exactly DIOd , even without requiring idempotence.
+
+
+2    Proof by ﬁxed rank-one projections
+The projection-commutation step is a special case of Arias, Gheondea and Gudder [8, Corol-
+lary 3.4]; we include its elementary proof and the connected-family consequence.
+
+Lemma 2. Let T : Mn → Mn be completely positive and unital. Suppose that T ﬁxes the rank-
+one projections onto unit vectors vα spanning Cn . Join two indices when hvα , vβ i 6= 0. If this
+graph is connected, then T = id.
+                                                  ∑          ∗
+Proof. Choose a Kraus representation T (X) =         r Ar XAr . For a ﬁxed projection P , both
+T (P ) = P and T (I − P ) = I − P hold. Hence
+                                               ∑
+                  0 = (I − P )T (P )(I − P ) =   ((I − P )Ar P )((I − P )Ar P )∗ .
+                                                   r
+
+Each summand is positive, so (I − P )Ar P = 0 for every r. Applying the same argument to
+I − P gives P Ar (I − P ) = 0. Thus Ar P = P Ar . Write Ar vα = λr,α vα . Commutation with
+Pα = |vα ihvα | also gives hvα |Ar = λr,α hvα |. Consequently
+
+                                      (λr,α − λr,β )hvα , vβ i = 0.
+
+Connectivity makes
+                 ∑ each eigenvalue independent of α; spanning then gives Ar = λr I. Finally,
+unitality implies r |λr |2 = 1, so T (X) = X.
+
+Proof of Theorem 1. The channel Dd commutes with ∆d , since both ∆d Dd and Dd ∆d equal Dd .
+Its ﬁxed Choi matrix Id2 /d implies T (Id2 ) = Id2 .
+    For a permutation p of {0, . . . , d − 1}, let Pp |ji = |p(j)i. Put D∅ = I, and for each index j
+let Dj be diagonal with i at position j and 1 elsewhere, where i2 = −1. All monomial unitaries
+Up,q = Pp Dq , for q ∈ {∅, 0, . . . , d − 1}, satisfy AdUp,q ∆d = ∆d AdUp,q : diagonal phases cancel
+on diagonal entries, and permutations relabel those entries. Therefore T ﬁxes the rank-one
+projections onto
+                                            vp,q = d−1/2 |Up,q ii.
+These vectors span Cd ⊗ Cd , because
+                                                 i−1
+                                   vp,j − vp,∅ = √ |ji ⊗ |p(j)i,
+                                                   d
+and for each pair j, k a permutation with p(j) = k exists.
+   Each vp,j is joined to vp,∅ since
+
+                                  hvp,∅ , vp,j i = (d − 1 + i)/d 6= 0.
+
+If p′ = p ◦ τ for a transposition τ , then
+
+                           hvp,∅ , vp′ ,∅ i = Tr(Pp∗ Pp′ )/d = (d − 2)/d 6= 0.
+
+
+                                                   2
+Every permutation is a product of transpositions, so the whole graph is connected. Lemma 2
+gives T = id, hence Θ = id by the Choi isomorphism.
+    To see why this forbids the speciﬁed ﬁxed set, take
+                                       (            )
+                                         3/5 −4/5
+                                   R=                 ⊕ Id−2 .
+                                         4/5 3/5
+
+This is unitary, and (RE00 R∗ )01 = 12/25, whereas (∆d (RE00 R∗ ))01 = 0. Thus AdR is not in
+DIOd , but the identity superchannel ﬁxes it.
+
+
+3    Positive cases and the nonuniformity obstruction
+Corollary 3. Let P be an orthogonal projection on Cd , Q = I − P , and Λ(X) = P XP + QXQ.
+There is an idempotent deterministic superchannel whose ﬁxed linear maps are exactly those
+commuting with Λ. In particular, the ﬁxed-set question for complete dephasing has a positive
+answer in dimensions 1 and 2.
+
+Proof. Let Z = P − Q, so Z ∗ = Z, Z 2 = I. Put C = AdZ and deﬁne
+
+                               Γ(N ) = CN C,       Θ = (id +Γ)/2.
+
+Both terms are physical pre-/post-processings, and their equal random mixture is a deterministic
+superchannel. Since C 2 = id, we have Γ2 = id and Θ2 = Θ. Moreover,
+
+                Θ(N ) = N ⇐⇒ CN C = N ⇐⇒ N C = CN ⇐⇒ N Λ = ΛN ,
+
+where the last step uses Λ = (id +C)/2. For d = 2 and P = E00 , Λ = ∆2 . For d = 1, all linear
+maps commute with ∆1 = id, and the identity superchannel supplies the corresponding ﬁxed
+set.
+
+Corollary 4. Let a, b ≥ 1, and consider channels on Ma ⊗ Mb . For either destruction Da ⊗ idb
+with a ≥ 2, or ∆a ⊗ idb with a ≥ 3, any complex-linear transformation with completely positive
+Choi action ﬁxing every destruction-covariant channel is the identity. Neither covariant class is
+an exact physical ﬁxed set. For ∆a ⊗ idb , such a ﬁxed-set projection exists exactly when a ≤ 2.
+In particular, the answer is negative for nonuniformity and conditional nonuniformity in Table I
+of Yoeli and Gour.
+
+Proof. First take b = 1, write d = a, and consider destruction Dd . For CPTP N , commuting
+with Dd is equivalent to N (I/d) = I/d. This class contains Dd and every unitary channel. For
+d ≥ 3 the proof of Theorem 1 therefore applies unchanged. For d = 2, the six monomial vectors
+used there split into two connected families, for the identity and transposition permutations.
+Their( span
+          ) is still all of C4 . The rational rotation R displayed above connects them: with
+X = 01 10 and D0 = diag(i, 1),
+                                                  ∗
+                    2 Tr(R) = 3/5 6= 0,     2 Tr(R XD0 ) = 2(i − 1)/5 6= 0.
+                    1                       1
+
+
+The seven-vector family is connected, so Lemma 2 applies. Finally, the channel N0 (X) =
+Tr(X)E00 is not uniformity preserving. The identity superchannel ﬁxes it, excluding the re-
+quested exact ﬁxed set.
+   For the tensor extensions, in each dimension r choose the connected spanning unitary Choi
+family just constructed: the monomial family for r ≥ 3, the seven-vector family for r = 2, and
+the single identity vector for r = 1. For dephasing on the ﬁrst factor with a ≥ 3, use only its
+monomial family there. Every product unitary UA ⊗ VB so obtained is covariant for the speciﬁed
+destruction. Its normalized Choi vector is the tensor product of the two local vectors, up to
+
+                                               3
+a ﬁxed reordering of tensor factors. These vectors span the full Choi space, and their overlap
+graph is connected: an edge in either local graph gives an edge with the other coordinate ﬁxed.
+Both destructions are unital, so their covariant classes contain the global completely depolarizing
+channel. The Choi action is therefore unital, and Lemma 2 applies. For Da ⊗ idb , the channel
+N0 ⊗ idb is not covariant; for ∆a ⊗ idb , use AdR ⊗ idb instead. Finally, a = 2 is two-sector
+pinching with P = E00 ⊗ Ib , covered by Corollary 3; a = 1 gives the identity destruction.
+
+
+4    Two-sided destruction and linear projections
+Let ∆A : MdA → MdA and ∆B : MdB → MdB be idempotent destruction channels, and let
+N : MdA → MdB . The known construction Π(N ) = ∆B N ∆A is physical and idempotent.
+Its ﬁxed maps satisfy exactly N = ∆B N = N ∆A : apply either idempotent to N = Π(N );
+the converse is immediate. These are stronger conditions than ∆B N = N ∆A . For complete
+dephasing, this is the two-sided construction of Saxena, Chitambar and Gour (2019 preprint;
+2020 publication) [5, Eq. (4)], reproduced in Eq. (29) of Yoeli–Gour v1 and Eq. (31) of v2. In
+the equal-dimensional case it is Πd (N ) = ∆d N ∆d [1, p. 4]; it becomes Eq. (31) in v2 [2, p. 5].
+It is physical and idempotent. Its ﬁxed channels are precisely
+                                ∑                               ∑
+                      N (X) =      sk|j Xjj Ekk ,  sk|j ≥ 0,       sk|j = 1.
+                                j,k                              k
+
+Indeed, N = Πd (N ) removes every oﬀ-diagonal input matrix unit and forces each N (Ejj ) to be
+diagonal; positivity and trace preservation give the stated stochastic columns. Conversely, every
+displayed channel is ﬁxed by Πd . Such channels commute with ∆d , but for d ≥ 2 this inclusion
+is strict: the identity channel commutes with ∆d and is not ﬁxed by Πd . Thus the obstruction
+concerns the larger covariant class, not the validity of Eq. (29).
+    The other explicit example following Eq. (29) also survives unchanged. More generally, put
+∆A = id and ∆B (X) = Tr(X)γ for a full-rank density matrix γ. For CPTP N , ∆B N is the
+constant channel X 7→ Tr(X)γ. Hence covariance is precisely equality with that channel, and
+N 7→ ∆B N is the required idempotent superchannel. The source’s uniform channel is γ = I/dB .
+Corollary 5. For arbitrary idempotent linear maps ∆A , ∆B , the formula
+                           Q(N ) = ∆B N ∆A + (id −∆B )N (id −∆A )
+is an idempotent linear projection with ﬁxed space exactly {N : ∆B N = N ∆A }. For complete
+dephasing on M3 , it sends some CPTP maps to maps that are not completely positive.
+Proof. The idempotents split the input and output spaces into their ranges and kernels. Covari-
+ance says that the two oﬀ-diagonal blocks of N vanish, and Q retains exactly the two diagonal
+blocks. This proves idempotence and the ﬁxed-space characterization. For the positivity claim
+take the real unitary
+                                                      
+                                7 −4 −4                  1 (          )
+                           1                        2
+                       U=      −4 1 −8 = I − 2 1 2 2 .
+                           9                         9
+                               −4 −8 1                   2
+In the Choi matrix of Q(AdU ), the principal submatrix indexed by (0, 0), (1, 1), (0, 2) is
+                                                    
+                                          49 7     0
+                                      1 
+                                           7   1 −4 .
+                                     81
+                                          0 −4 16
+Its determinant is −784/531441 < 0, so the Choi matrix is not positive. This is an obstruction
+to this particular linear projection; the nonexistence of any physical projection follows from
+Theorem 1.
+
+                                                4
+    The same issue already appears for aﬃne sets of states. For completely positive resource-
+destroying maps, Gour [9, Appendix F, Theorem 2] already requires Choi positivity in addition
+to aﬃnity. The following example concerns the weaker positivity requirement in the state-set
+deﬁnition below. In the terminology of Gour [7, Deﬁnition 9.7], a set is aﬃne when any aﬃne
+combination of its elements that is a density matrix remains in the set.
+
+Corollary 6. The aﬃne set F = {ρ ∈ M3 : ρ ≥ 0, Tr ρ = 1, ρ02 = 0} admits no self-adjoint
+linear resource-destroying map, that is, no Hilbert–Schmidt self-adjoint linear map taking every
+state into F and ﬁxing every state in F .
+
+Proof. The real span of F is the Hermitian subspace S = {H = H ∗ : H02 = 0}. Indeed, I/3
+belongs to F , and every traceless direction in S has suﬃciently small positive and negative
+perturbations of I/3 inside F . Such a resource-destroying map would be an idempotent with
+range S on the Hermitian matrices. Self-adjointness makes it the orthogonal projection onto S,
+which deletes entries (0, 2) and (2, 0). Applied to the state 31 (1, 1, 1)T (1, 1, 1), it yields
+                                      
+                                 1 1 0
+                              1
+                                 1 1 1 ,          det = −1/27 < 0,
+                              3
+                                 0 1 1
+
+which is not a state, a contradiction.
+
+   Thus the assertion that “there exists a unique self-adjoint RDM” for every aﬃne set in
+Theorem 9.2 of arXiv:2402.05474v2, printed p. 442, fails as stated. This observation concerns
+that version, not an identiﬁcation of its theorem numbering or wording with a later book edition.
+
+Covariance under a twirl versus its group. The distinction in v1, p. 4, Open directions, is
+already visible for qubits. For the diagonal-phase group the twirl is ∆2 . The swap channel AdX
+commutes with ∆2 , but does not commute with Addiag(1,i) : on E01 the two orders give −iE10
+and iE10 . This reproves the source’s strict distinction; it does not settle its broader question
+about restricted free operations.
+
+
+
+
+                                               5
+5    Source coverage and veriﬁcation scope
+ Source item                                      Mathematical coverage
+ v1, p. 5, Open directions, ﬁxed-superchannel     Answered: no in general; complete dephasing for all
+ question                                         d ≥ 3, Theorem 1.
+ Complete-dephasing boundary cases                Not posed separately; proved for d = 1, 2;
+                                                  Corollary 3.
+ Two-sector pinching; v1, Table I,                Not posed separately; positive construction and
+ nonuniformity and conditional                    obstruction proved, Corollaries 3 and 4.
+ nonuniformity
+ Dephasing with an unrestricted side system       Not posed separately; same classiﬁcation by the
+                                                  dephased dimension, Corollary 4.
+ v1, Eq. (29); v2, Eq. (31), classical channels   Reproved; prior proof Saxena–Chitambar–Gour
+                                                  (2019/2020), Eq. (4).
+ v1, p. 4, after Eq. (29), uniform channel        Reproved; prior example Yoeli–Gour (2026);
+                                                  extended to full-rank replacers.
+ v1, p. 4, group twirl versus group covariance    Reproved; prior distinction Yoeli–Gour (2026);
+                                                  explicit qubit witness above.
+ Linear projection onto the covariance            Not posed; obstruction proved, Corollary 5.
+ subspace
+ v1 reference [26], arXiv:2402.05474v2,           Refuted (explicit counterexample), Corollary 6.
+ Theorem 9.2
+ v1, Open directions: nonphysical destruction     Not covered.
+ maps and restricted free channels
+ v1, Open directions: higher dynamical/GPT        Not covered.
+ reversibility
+
+    In the Lean module YoeliGourDestructionSuperchannelRefutation, the pinned declara-
+tion result proves the negation of the universal admissible-system ﬁxed-set claim, using qutrit
+complete dephasing. Its helper fixes_dio_identity establishes the qutrit rigidity statement.
+All other results above have written proofs, including the dimension-uniform extension, the
+boundary cases and the sibling corollaries. The accompanying exact-arithmetic program checks
+ﬁnite qutrit and qubit families, selected two-sector pinchings, both negative determinants, the
+replacer identity and the group-covariance witness. These ﬁnite checks do not supply an all-
+dimension proof.
+
+
+References
+[1] G. Yoeli and G. Gour, Instability as a Quantum Resource, arXiv:2602.18323v1 (2026), espe-
+    cially pp. 1, 4–5, Eq. (1), Eq. (29), and Open directions.
+[2] G. Yoeli and G. Gour, Instability as a Quantum Resource, arXiv:2602.18323v2 (2026), espe-
+    cially p. 5, Eq. (31) and Open directions.
+[3] Z.-W. Liu, X. Hu, and S. Lloyd, Resource Destroying Maps, Phys. Rev. Lett. 118, 060502
+    (2017), doi:10.1103/PhysRevLett.118.060502.
+[4] G. Chiribella, G. M. D’Ariano, and P. Perinotti, Transforming quantum operations: quantum
+    supermaps, EPL 83, 30004 (2008), doi:10.1209/0295-5075/83/30004.
+[5] G. Saxena, E. Chitambar, and G. Gour, Dynamical Resource Theory of Quantum Coherence,
+    Phys. Rev. Research 2, 023298 (2020), doi:10.1103/PhysRevResearch.2.023298.
+[6] F. Ahnefeld, T. Theurer, and M. B. Plenio, The Structure of Higher-Order Quantum Re-
+    sources with an Application to Coherence, arXiv:2609.40186v1 (2026), Deﬁnition 9, Theo-
+    rem 10 and Appendix C, Eq. (C252c).
+
+                                                    6
+[7] G. Gour, Resources of the Quantum World, arXiv:2402.05474v2 (2024), Section 9.3.1, Deﬁ-
+    nitions 9.9–9.10 and Theorem 9.2, printed pp. 440–443.
+
+[8] A. Arias, A. Gheondea, and S. Gudder, Fixed points of quantum operations, J. Math. Phys.
+    43, 5872–5881 (2002), doi:10.1063/1.1519669, Corollary 3.4.
+
+[9] G. Gour, Quantum resource theories in the single-shot regime, Phys. Rev. A 95, 062314
+    (2017), arXiv:1610.04247v3, Appendix F, Theorem 2.
+
+
+© 2026 Haobo Ma and Wenlin Zhang. Licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0).
+
+
+
+
+                                              7
+
